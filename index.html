@@ -63,27 +63,6 @@ section[id]{scroll-margin-top:84px}
 .inside-fig{margin:0}
 .inside-fig img{width:100%;height:clamp(320px,52vw,600px);object-fit:cover;border-radius:var(--radius);border:1px solid var(--line2);box-shadow:var(--shadow)}
 
-/* the desk */
-.desk-sec{padding:52px 0 8px}
-.desk{background:
-  repeating-linear-gradient(90deg, rgba(120,84,40,.14) 0 2px, transparent 2px 118px),
-  linear-gradient(180deg,#d9b57e,#c9a266);
-  border:1px solid #a97f45;border-radius:var(--radius);box-shadow:var(--shadow);
-  padding:34px 28px 40px}
-.papers{display:grid;grid-template-columns:minmax(0,440px);justify-content:center}
-.paper{background:var(--paper);border:1px solid #e2d9bd;border-radius:4px;box-shadow:0 10px 22px rgba(80,58,24,.28);padding:20px;text-decoration:none;color:var(--ink);display:block;text-align:left;width:100%;transform:rotate(-1.4deg);transition:transform .18s ease, box-shadow .18s ease}
-.paper:hover{transform:rotate(0) translateY(-3px);box-shadow:0 16px 28px rgba(80,58,24,.32)}
-.paper .mono{color:var(--ember);display:block;margin-bottom:6px}
-.paper b{font-family:"IM Fell English",serif;font-weight:400;font-size:1.5rem;display:block;line-height:1.1;margin-bottom:6px}
-.paper span.note{color:var(--ink2);font-size:.96rem;line-height:1.5;display:block}
-.paper span.go{display:block;margin-top:12px;font-weight:600;color:var(--moss)}
-
-/* pinshift */
-.pinshift{padding:52px 0 8px}
-.pin-card{background:var(--paper);border:1px solid var(--line2);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
-.pin-card .mono{color:var(--ember)}
-.pin-card p{color:var(--ink2);margin:12px 0 0;max-width:42em;font-size:1.08rem}
-
 section.block{padding:52px 0 8px}
 .rule{height:1px;background:var(--line);margin-top:44px}
 
@@ -100,8 +79,6 @@ footer a{color:#fff}
 
 <nav class="topnav" aria-label="On this page">
   <div class="wrap topnav-inner">
-    <a href="#desk">Current work</a>
-    <a href="#pinshift">Pinshift</a>
     <a href="#about">About</a>
   </div>
 </nav>
@@ -112,9 +89,6 @@ footer a{color:#fff}
     <span class="mono">House of Pineau</span>
     <h1>E.L. Pineau</h1>
     <p>Games and stories from a shed by the river.</p>
-    <div class="cta-row">
-      <a class="btn primary" href="#desk">Current work ↓</a>
-    </div>
   </div>
 </header>
 
@@ -129,39 +103,6 @@ footer a{color:#fff}
   </div>
 </section>
 
-<!-- THE DESK -->
-<section class="desk-sec" id="desk" aria-labelledby="desk-heading">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="desk-heading">Current work</h2>
-    </div>
-    <div class="desk">
-      <div class="papers">
-        <a class="paper" href="#pinshift">
-          <span class="mono">Game · Arduboy</span>
-          <b>Pinshift</b>
-          <span class="note">A kind puzzle game of rotating triangle bumpers and a smiling Runner.</span>
-          <span class="go">See Pinshift ↓</span>
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PINSHIFT -->
-<section class="pinshift" id="pinshift" aria-labelledby="pinshift-heading">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="pinshift-heading">Pinshift</h2>
-    </div>
-    <div class="pin-card">
-      <span class="mono">Arduboy puzzle game</span>
-      <p>Pinshift is a kind puzzle game for the Arduboy handheld: rotating triangle bumpers, movement on a grid, and a Runner who smiles through all of it. The motion runs on real physics — spring and pressure, no tuned numbers faking the feel.</p>
-    </div>
-    <div class="rule"></div>
-  </div>
-</section>
-
 <!-- CLOSING -->
 <section class="block" id="about" aria-labelledby="closing-heading">
   <div class="wrap">
@@ -169,7 +110,7 @@ footer a{color:#fff}
       <h2 id="closing-heading" style="font-family:'IM Fell English',serif;font-weight:400;font-size:clamp(2rem,5vw,2.9rem);line-height:1.05;margin:.15em 0 .4em">About</h2>
       <p><strong>I’m E.L. Pineau</strong> — Pineau is the original name of my Penney line, out of Quebec — a writer and creator in Traverse City, Michigan. My stories move in simple beats, alternating intensity. I think in shapes. I believe memories work across time, that form itself can be the scary thing, and that a word I have to invent is sometimes the truest one on the page.</p>
       <p>That’s the education this site offers: not a list of opinions, but a way of seeing — the same world, the same God — worked out in whatever goes up here. Check back. When something new is ready, you’ll find it here.</p>
-      <p><a href="#desk">Back to the top ↑</a></p>
+      <p><a href="#">Back to the top ↑</a></p>
     </div>
   </div>
 </section>
