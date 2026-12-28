@@ -1,10 +1,21 @@
 # House of Pineau
 
-Static site for [elpineau.com](https://elpineau.com). The home page and National Cone Society share banner.webp. New Man lives under /new-man/. All three pages run without a backend.
+Static site for [elpineau.com](https://elpineau.com). GitHub Pages serves the static site behind Cloudflare. The homepage includes the hillside, the shed interior and Pinshift. National Cone Society still uses banner.webp. New Man lives under /new-man/.
+
+## Design guide for future additions
+
+Keep the hillside and shed as two views of one place. Open on the winding path, show the interior on request, and preserve a direct route to the work below. Both the painting and its labeled control should work by keyboard and touch. New projects should follow the existing project layout. Review a separate mockup before changing the visual direction.
+
+- Keep the dark navy sky, sparse pixel stars, gold wordmark, beveled borders, cream serif text and mint links. Reuse the existing CSS and spacing.
+- Give each project its own heading, direct link, concise description and original artwork. Follow the Pinshift reading order at wide and narrow widths. Keep the primary action distinct from optional support.
+- Maintain 44 px controls, visible keyboard focus, a skip link, descriptive image alternatives and reduced-motion behavior. Keep animations optional and pausable.
+- Reserve image dimensions. Use responsive sources and content hashes in filenames. Load secondary scenes on demand. Never replace the contents behind an existing hashed URL.
+- Check 320, 390, 710, 711, 768 and 1440 px widths, including Tab, Enter and Space. Check that the scene can be entered and left, the GIF controls work, and the links still point to the intended release and creator.
+- Compare cold loads with the first published layout. The local 390 px, 1x test used about 307 KB with Brotli and the desktop 1x test used about 950 KB. Record the reason for material increases. Check the social preview, canonical address and alt text after each change.
 
 ## Preview
 
-Run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root. Open http://127.0.0.1:8000/ and follow the Society link and banner back. Visit /new-man/ separately to check the game.
+Run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root. Check [home](http://127.0.0.1:8000/), [National Cone Society](http://127.0.0.1:8000/national-cone-society/) and [New Man](http://127.0.0.1:8000/new-man/). Test the Society banner link back home.
 
 ## Publish
 
