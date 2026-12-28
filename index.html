@@ -191,7 +191,8 @@ window.addEventListener('wheel',e=>{
   pull-=e.deltaY*(e.deltaMode?32:1);
   if(pull>=60)showView(true);
  }
-},{passive:true});
+// Read scrollY before the browser applies this wheel delta. Never cancel it.
+},{passive:false});
 window.addEventListener('touchstart',e=>{
  startY=e.touches.length===1&&scrollY<=0?e.touches[0].clientY:null;
 },{passive:true});
