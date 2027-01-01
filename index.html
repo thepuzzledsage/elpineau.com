@@ -100,6 +100,10 @@ figure img{height:auto;aspect-ratio:2;object-fit:contain}
 }
 @media(pointer:coarse){html{overscroll-behavior-y:contain}}
 .actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}.actions .download{margin:0;flex:1 1 auto}.actions .file{justify-content:center;color:#b4c4f2;background:#272c52;border-color:#656d98 #09091d #09091d #656d98}.actions .file:hover{background:#393e69;color:white}.actions .start{font-size:16px}.start:before{content:"";border-left:10px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.tip-jar{display:flex;align-items:center;justify-content:center;gap:12px;width:fit-content;max-width:100%;margin:26px auto 32px;padding:12px 22px;background:#12142c;border:1px solid #41466e;box-shadow:inset 0 1px #252946;font: bold 14px/1.5 "Courier New",monospace;text-decoration:none}
+.tip-jar strong{display:block;color:#ffda92}
+.tip-jar small{font-size:13px;text-decoration:underline;text-underline-offset:3px}
+.tip-jar:hover,.tip-jar:focus-visible{background:#191d3b;border-color:#8187b4}
 </style></head><body><a class="skip" href="#kickshin">Skip to games</a>
 <canvas id="stars" aria-hidden="true"></canvas><main id="home" tabindex="-1">
 <header><h1 aria-label="House of Pineau"><svg viewBox="0 0 111 7" aria-hidden="true"><defs><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffffd8"/><stop offset=".52" stop-color="#ffd785"/><stop offset="1" stop-color="#ed8a56"/></linearGradient></defs><path fill="url(#gold)" fill-rule="nonzero" d="M0 0h1v1h-1ZM1 0h1v1h-1ZM2 0h1v1h-1ZM4 0h1v1h-1ZM5 0h1v1h-1ZM6 0h1v1h-1ZM1 1h1v1h-1ZM5 1h1v1h-1ZM1 2h1v1h-1ZM5 2h1v1h-1ZM1 3h1v1h-1ZM2 3h1v1h-1ZM3 3h1v1h-1ZM4 3h1v1h-1ZM5 3h1v1h-1ZM1 4h1v1h-1ZM5 4h1v1h-1ZM1 5h1v1h-1ZM5 5h1v1h-1ZM0 6h1v1h-1ZM1 6h1v1h-1ZM2 6h1v1h-1ZM4 6h1v1h-1ZM5 6h1v1h-1ZM6 6h1v1h-1ZM10 0h1v1h-1ZM11 0h1v1h-1ZM12 0h1v1h-1ZM9 1h1v1h-1ZM13 1h1v1h-1ZM8 2h1v1h-1ZM14 2h1v1h-1ZM8 3h1v1h-1ZM14 3h1v1h-1ZM8 4h1v1h-1ZM14 4h1v1h-1ZM9 5h1v1h-1ZM13 5h1v1h-1ZM10 6h1v1h-1ZM11 6h1v1h-1ZM12 6h1v1h-1ZM16 0h1v1h-1ZM17 0h1v1h-1ZM18 0h1v1h-1ZM20 0h1v1h-1ZM21 0h1v1h-1ZM22 0h1v1h-1ZM17 1h1v1h-1ZM21 1h1v1h-1ZM17 2h1v1h-1ZM21 2h1v1h-1ZM17 3h1v1h-1ZM21 3h1v1h-1ZM17 4h1v1h-1ZM21 4h1v1h-1ZM17 5h1v1h-1ZM21 5h1v1h-1ZM18 6h1v1h-1ZM19 6h1v1h-1ZM20 6h1v1h-1ZM26 0h1v1h-1ZM27 0h1v1h-1ZM28 0h1v1h-1ZM29 0h1v1h-1ZM30 0h1v1h-1ZM25 1h1v1h-1ZM30 1h1v1h-1ZM25 2h1v1h-1ZM26 3h1v1h-1ZM27 3h1v1h-1ZM28 3h1v1h-1ZM29 4h1v1h-1ZM24 5h1v1h-1ZM29 5h1v1h-1ZM24 6h1v1h-1ZM25 6h1v1h-1ZM26 6h1v1h-1ZM27 6h1v1h-1ZM28 6h1v1h-1ZM32 0h1v1h-1ZM33 0h1v1h-1ZM34 0h1v1h-1ZM35 0h1v1h-1ZM36 0h1v1h-1ZM37 0h1v1h-1ZM38 0h1v1h-1ZM33 1h1v1h-1ZM38 1h1v1h-1ZM33 2h1v1h-1ZM36 2h1v1h-1ZM33 3h1v1h-1ZM34 3h1v1h-1ZM35 3h1v1h-1ZM36 3h1v1h-1ZM33 4h1v1h-1ZM36 4h1v1h-1ZM33 5h1v1h-1ZM38 5h1v1h-1ZM32 6h1v1h-1ZM33 6h1v1h-1ZM34 6h1v1h-1ZM35 6h1v1h-1ZM36 6h1v1h-1ZM37 6h1v1h-1ZM38 6h1v1h-1ZM46 0h1v1h-1ZM47 0h1v1h-1ZM48 0h1v1h-1ZM45 1h1v1h-1ZM49 1h1v1h-1ZM44 2h1v1h-1ZM50 2h1v1h-1ZM44 3h1v1h-1ZM50 3h1v1h-1ZM44 4h1v1h-1ZM50 4h1v1h-1ZM45 5h1v1h-1ZM49 5h1v1h-1ZM46 6h1v1h-1ZM47 6h1v1h-1ZM48 6h1v1h-1ZM52 0h1v1h-1ZM53 0h1v1h-1ZM54 0h1v1h-1ZM55 0h1v1h-1ZM56 0h1v1h-1ZM57 0h1v1h-1ZM58 0h1v1h-1ZM53 1h1v1h-1ZM58 1h1v1h-1ZM53 2h1v1h-1ZM56 2h1v1h-1ZM53 3h1v1h-1ZM54 3h1v1h-1ZM55 3h1v1h-1ZM56 3h1v1h-1ZM53 4h1v1h-1ZM56 4h1v1h-1ZM53 5h1v1h-1ZM52 6h1v1h-1ZM53 6h1v1h-1ZM54 6h1v1h-1ZM64 0h1v1h-1ZM65 0h1v1h-1ZM66 0h1v1h-1ZM67 0h1v1h-1ZM68 0h1v1h-1ZM65 1h1v1h-1ZM69 1h1v1h-1ZM65 2h1v1h-1ZM69 2h1v1h-1ZM65 3h1v1h-1ZM66 3h1v1h-1ZM67 3h1v1h-1ZM68 3h1v1h-1ZM65 4h1v1h-1ZM65 5h1v1h-1ZM64 6h1v1h-1ZM65 6h1v1h-1ZM66 6h1v1h-1ZM73 0h1v1h-1ZM74 0h1v1h-1ZM75 0h1v1h-1ZM76 0h1v1h-1ZM77 0h1v1h-1ZM75 1h1v1h-1ZM75 2h1v1h-1ZM75 3h1v1h-1ZM75 4h1v1h-1ZM75 5h1v1h-1ZM73 6h1v1h-1ZM74 6h1v1h-1ZM75 6h1v1h-1ZM76 6h1v1h-1ZM77 6h1v1h-1ZM80 0h1v1h-1ZM81 0h1v1h-1ZM84 0h1v1h-1ZM85 0h1v1h-1ZM86 0h1v1h-1ZM81 1h1v1h-1ZM82 1h1v1h-1ZM85 1h1v1h-1ZM81 2h1v1h-1ZM82 2h1v1h-1ZM85 2h1v1h-1ZM81 3h1v1h-1ZM83 3h1v1h-1ZM85 3h1v1h-1ZM81 4h1v1h-1ZM84 4h1v1h-1ZM85 4h1v1h-1ZM81 5h1v1h-1ZM84 5h1v1h-1ZM85 5h1v1h-1ZM80 6h1v1h-1ZM81 6h1v1h-1ZM82 6h1v1h-1ZM85 6h1v1h-1ZM88 0h1v1h-1ZM89 0h1v1h-1ZM90 0h1v1h-1ZM91 0h1v1h-1ZM92 0h1v1h-1ZM93 0h1v1h-1ZM94 0h1v1h-1ZM89 1h1v1h-1ZM94 1h1v1h-1ZM89 2h1v1h-1ZM92 2h1v1h-1ZM89 3h1v1h-1ZM90 3h1v1h-1ZM91 3h1v1h-1ZM92 3h1v1h-1ZM89 4h1v1h-1ZM92 4h1v1h-1ZM89 5h1v1h-1ZM94 5h1v1h-1ZM88 6h1v1h-1ZM89 6h1v1h-1ZM90 6h1v1h-1ZM91 6h1v1h-1ZM92 6h1v1h-1ZM93 6h1v1h-1ZM94 6h1v1h-1ZM99 0h1v1h-1ZM98 1h1v1h-1ZM100 1h1v1h-1ZM98 2h1v1h-1ZM100 2h1v1h-1ZM97 3h1v1h-1ZM101 3h1v1h-1ZM97 4h1v1h-1ZM98 4h1v1h-1ZM99 4h1v1h-1ZM100 4h1v1h-1ZM101 4h1v1h-1ZM97 5h1v1h-1ZM101 5h1v1h-1ZM96 6h1v1h-1ZM97 6h1v1h-1ZM98 6h1v1h-1ZM100 6h1v1h-1ZM101 6h1v1h-1ZM102 6h1v1h-1ZM104 0h1v1h-1ZM105 0h1v1h-1ZM106 0h1v1h-1ZM108 0h1v1h-1ZM109 0h1v1h-1ZM110 0h1v1h-1ZM105 1h1v1h-1ZM109 1h1v1h-1ZM105 2h1v1h-1ZM109 2h1v1h-1ZM105 3h1v1h-1ZM109 3h1v1h-1ZM105 4h1v1h-1ZM109 4h1v1h-1ZM105 5h1v1h-1ZM109 5h1v1h-1ZM106 6h1v1h-1ZM107 6h1v1h-1ZM108 6h1v1h-1Z"/></svg></h1><div class="by">E.L. Pineau</div></header>
@@ -154,7 +158,7 @@ btn.onclick=()=>play(im.src!==gif)})();
     <p>Explore all 50 rooms with unlimited flips in Easy. Try them again in Hard, where every flip counts.</p>
     <div class="actions"><a class="download start" aria-label="Play Pinshift" href="/play/pinshift/">Play</a><a class="download file" data-event="pinshift-download" href="https://github.com/thepuzzledsage/pinshift-arduboy/releases/download/v1.0.0/Pinshift.hex"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Pinshift.hex</a></div>
     <small class="file">Pinshift.hex · Arduboy FX</small>
-    <div class="links"><a href="https://thepuzzledsage.itch.io/pinshift">itch.io</a><a href="/play/pinshift/notices.zip">License &amp; Notices</a><a href="https://github.com/thepuzzledsage/pinshift-arduboy">Guide &amp; source on GitHub</a><a data-event="ko-fi" href="https://ko-fi.com/thepuzzledsage">Support my work on Ko-fi</a></div>
+    <div class="links"><a href="https://thepuzzledsage.itch.io/pinshift">itch.io</a><a href="/play/pinshift/notices.zip">License &amp; Notices</a><a href="https://github.com/thepuzzledsage/pinshift-arduboy">Guide &amp; source on GitHub</a></div>
    </div>
   </article>
   <figure>
@@ -174,6 +178,14 @@ motion.addEventListener?.('change',e=>{if(e.matches)stop()});
 btn.onclick=()=>play(im.src!==gif)})();
 </script>
 <p class="intro">we have the gift of being able to see and use tools and dream of more</p>
+<a class="tip-jar" data-event="ko-fi" href="https://ko-fi.com/thepuzzledsage">
+ <svg aria-hidden="true" width="32" height="36" viewBox="0 0 16 18" shape-rendering="crispEdges">
+  <path fill="#929bc6" d="M3 1h10v3H3zM3 5h10v1h2v10h-2v1H3v-1H1V6h2z"/>
+  <path fill="#22274b" d="M4 6h8v1h2v8h-2v1H4v-1H2V7h2z"/>
+  <path fill="#ffcf81" d="M3 2h10v1H3zM4 9h1V8h2v1h2V8h2v1h1v2h-1v1h-1v1H9v1H7v-1H6v-1H5v-1H4z"/>
+ </svg>
+ <span><strong>Tip jar</strong><small>Leave a tip on Ko-fi</small></span>
+</a>
 <footer><span>© E.L. Pineau · House of Pineau</span><a href="#home">Back to top ↑</a></footer></main>
 <script>
 // Count outbound clicks by request path without delaying navigation.
@@ -189,7 +201,7 @@ for(const link of document.querySelectorAll('a[data-event]')){
 }
 const outside=document.querySelector('#outside'),inside=document.querySelector('#inside'),place=document.querySelector('#place'),swap=document.querySelector('#switch'),scene=document.querySelector('.scene');
 const frame=document.querySelector('.frame'),expand=document.querySelector('#expand');
-const background=document.querySelectorAll('.skip,header,#pinshift,#kuri,#kickshin,.intro,footer');
+const background=document.querySelectorAll('.skip,header,#pinshift,#kuri,#kickshin,.intro,.tip-jar,footer');
 const bannerSizes=outside.sizes;
 let viewing=false,originY=0;
 function showView(open){
